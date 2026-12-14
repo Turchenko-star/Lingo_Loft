@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LingoLoft — Міжнародні контакти</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">Lingo<span>Loft</span></a>
+      <nav class="nav" id="navMenu">
+        <a href="index.html" class="nav-link" data-i18n="nav_home">Головна</a>
+        <a href="courses.html" class="nav-link" data-i18n="nav_languages">Мови (18)</a>
+        <a href="formats.html" class="nav-link" data-i18n="nav_formats">Формати та ціни</a>
+        <a href="contacts.html" class="nav-link active" data-i18n="nav_contacts">Контакти</a>
+      </nav>
+      <div class="header-actions">
+        <button class="lang-switch" id="langSwitch">EN</button>
+        <button class="btn btn-primary btn-sm open-modal-btn" data-i18n="btn_trial">Пробний урок</button>
+        <button class="burger" id="burgerBtn">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="badge" data-i18n="cnt_badge">Зв'язок зі школою</span>
+        <h1 data-i18n="cnt_title">Контакти LingoLoft у Європі</h1>
+        <p data-i18n="cnt_sub">Обирайте зручний регіональний відділ підтримки студентів або напишіть нам онлайн.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <!-- Disclaimer notice -->
+        <div class="demo-notice">
+          <span class="accent-dot"></span>
+          <p data-i18n="cnt_disclaimer">
+            <strong>Примітка:</strong> Наведені нижче номери телефонів та електронні адреси є вигаданими і використовуються виключно як демонстраційний приклад для портфоліо-сайту.
+          </p>
+        </div>
+
+        <div class="contacts-grid">
+          <!-- Ukraine -->
+          <div class="contact-card">
+            <div class="country-header">
+              <span class="country-code">UA</span>
+              <h3 data-i18n="c_ua">Україна (Головний офіс)</h3>
+            </div>
+            <p class="contact-line"><strong>Tel:</strong> +380 (44) 000-11-22</p>
+            <p class="contact-line"><strong>Email:</strong> lingoloft.ua@lingoloft-school.example</p>
+          </div>
+
+          <!-- United Kingdom -->
+          <div class="contact-card">
+            <div class="country-header">
+              <span class="country-code">UK</span>
+              <h3 data-i18n="c_uk">Велика Британія</h3>
+            </div>
+            <p class="contact-line"><strong>Tel:</strong> +44 20 7946 0192</p>
+            <p class="contact-line"><strong>Email:</strong> lingoloft.uk@lingoloft-school.example</p>
+          </div>
+
+          <!-- Italy -->
+          <div class="contact-card">
+            <div class="country-header">
+              <span class="country-code">IT</span>
+              <h3 data-i18n="c_it">Італія</h3>
+            </div>
+            <p class="contact-line"><strong>Tel:</strong> +39 06 5550 1482</p>
+            <p class="contact-line"><strong>Email:</strong> lingoloft.it@lingoloft-school.example</p>
+          </div>
+
+          <!-- Germany -->
+          <div class="contact-card">
+            <div class="country-header">
+              <span class="country-code">DE</span>
+              <h3 data-i18n="c_de">Німеччина</h3>
+            </div>
+            <p class="contact-line"><strong>Tel:</strong> +49 30 5550 8391</p>
+            <p class="contact-line"><strong>Email:</strong> lingoloft.de@lingoloft-school.example</p>
+          </div>
+
+          <!-- Poland -->
+          <div class="contact-card">
+            <div class="country-header">
+              <span class="country-code">PL</span>
+              <h3 data-i18n="c_pl">Польща</h3>
+            </div>
+            <p class="contact-line"><strong>Tel:</strong> +48 22 555 04 73</p>
+            <p class="contact-line"><strong>Email:</strong> lingoloft.pl@lingoloft-school.example</p>
+          </div>
+
+          <!-- Spain -->
+          <div class="contact-card">
+            <div class="country-header">
+              <span class="country-code">ES</span>
+              <h3 data-i18n="c_es">Іспанія</h3>
+            </div>
+            <p class="contact-line"><strong>Tel:</strong> +34 91 555 09 28</p>
+            <p class="contact-line"><strong>Email:</strong> lingoloft.es@lingoloft-school.example</p>
+          </div>
+
+          <!-- France -->
+          <div class="contact-card">
+            <div class="country-header">
+              <span class="country-code">FR</span>
+              <h3 data-i18n="c_fr">Франція</h3>
+            </div>
+            <p class="contact-line"><strong>Tel:</strong> +33 1 55 50 62 14</p>
+            <p class="contact-line"><strong>Email:</strong> lingoloft.fr@lingoloft-school.example</p>
+          </div>
+        </div>
+
+        <!-- Direct Message Block -->
+        <div class="contact-form-section">
+          <div class="contact-form-info">
+            <h2 data-i18n="cnt_form_title">Напишіть менеджеру LingoLoft</h2>
+            <p data-i18n="cnt_form_desc">Маєте запитання щодо розкладу, підбору викладача чи тестування для відеоуроків? Залиште повідомлення — ми відповідаємо протягом 15 хвилин у робочий час (09:00 – 21:00 CET).</p>
+            <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=700&q=80" alt="LingoLoft Support" class="contact-photo" />
+          </div>
+          <form class="contact-form-box" id="contactPageForm">
+            <label data-i18n="lbl_name">Ім'я</label>
+            <input type="text" required placeholder="Олена / Elena" />
+            <label>Email</label>
+            <input type="email" required placeholder="you@example.com" />
+            <label data-i18n="lbl_msg">Повідомлення</label>
+            <textarea rows="4" required placeholder="Яку мову та формат навчання ви розглядаєте?"></textarea>
+            <button type="submit" class="btn btn-primary" data-i18n="btn_send">Надіслати повідомлення</button>
+            <div class="form-success" id="contactSuccess" hidden data-i18n="cnt_sent">
+              Повідомлення надіслано! Дякуємо за звернення до LingoLoft.
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="index.html" class="logo footer-logo">Lingo<span>Loft</span></a>
+        <p class="footer-about" data-i18n="footer_about">Сучасна онлайн-школа іноземних мов. Навчання з комфортом, естетикою та фокусом на результат.</p>
+      </div>
+      <div>
+        <h4 data-i18n="footer_nav">Навігація</h4>
+        <ul class="footer-links">
+          <li><a href="index.html" data-i18n="nav_home">Головна</a></li>
+          <li><a href="courses.html" data-i18n="nav_languages">Мови (18)</a></li>
+          <li><a href="formats.html" data-i18n="nav_formats">Формати та ціни</a></li>
+          <li><a href="contacts.html" data-i18n="nav_contacts">Контакти</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 data-i18n="footer_contact">Зв'язок</h4>
+        <p>lingoloft.ua@lingoloft-school.example</p>
+        <p>+380 (44) 000-11-22 <small data-i18n="demo_short">(демо)</small></p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>© 2026 Турченко Валентина | v.turchenko_femp_17_24_b_d@knute.edu.ua</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal -->
+  <div class="modal-overlay" id="bookingModal">
+    <div class="modal">
+      <button class="modal-close" id="closeModal">×</button>
+      <h3 data-i18n="modal_title">Запис на пробний урок або тест</h3>
+      <p class="modal-sub" data-i18n="modal_sub">Заповніть форму, і менеджер LingoLoft зв'яжеться з вами для підбору програми.</p>
+      <form id="bookingForm" class="form-stack">
+        <input type="text" required placeholder="Ваше ім'я / Your name" />
+        <input type="email" required placeholder="Email" />
+        <select id="modalLangSelect"></select>
+        <select>
+          <option value="individual" data-i18n="fmt_1_title">Індивідуальні заняття</option>
+          <option value="group" data-i18n="fmt_2_title">Групові курси</option>
+          <option value="club" data-i18n="fmt_3_title">Розмовні клуби</option>
+          <option value="exam" data-i18n="fmt_4_title">Підготовка до іспиту</option>
+          <option value="video" data-i18n="fmt_5_title">Відео-уроки за тестом</option>
+        </select>
+        <button type="submit" class="btn btn-primary" data-i18n="modal_submit">Надіслати заявку</button>
+      </form>
+      <div class="form-success" id="formSuccess" hidden data-i18n="modal_success">
+        Дякуємо! Ваша заявка прийнята. Менеджер надішле тест на вказану пошту.
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

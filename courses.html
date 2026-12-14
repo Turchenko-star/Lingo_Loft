@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LingoLoft — Усі іноземні мови</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">Lingo<span>Loft</span></a>
+      <nav class="nav" id="navMenu">
+        <a href="index.html" class="nav-link" data-i18n="nav_home">Головна</a>
+        <a href="courses.html" class="nav-link active" data-i18n="nav_languages">Мови (18)</a>
+        <a href="formats.html" class="nav-link" data-i18n="nav_formats">Формати та ціни</a>
+        <a href="contacts.html" class="nav-link" data-i18n="nav_contacts">Контакти</a>
+      </nav>
+      <div class="header-actions">
+        <button class="lang-switch" id="langSwitch">EN</button>
+        <button class="btn btn-primary btn-sm open-modal-btn" data-i18n="btn_trial">Пробний урок</button>
+        <button class="burger" id="burgerBtn">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="badge" data-i18n="courses_badge">Каталог напрямків</span>
+        <h1 data-i18n="courses_title">18 іноземних мов у LingoLoft</h1>
+        <p data-i18n="courses_sub">Використовуйте фільтри та сортування за алфавітом чи популярністю, щоб швидко знайти потрібну мову.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <!-- Filter & Sort Controls -->
+        <div class="filter-bar">
+          <div class="filter-buttons" id="categoryFilters">
+            <button class="filter-btn active" data-filter="all" data-i18n="flt_all">Усі (18)</button>
+            <button class="filter-btn" data-filter="popular" data-i18n="flt_popular">★ Популярні</button>
+            <button class="filter-btn" data-filter="slavic" data-i18n="flt_slavic">Слов'янські</button>
+            <button class="filter-btn" data-filter="romance" data-i18n="flt_romance">Романські</button>
+            <button class="filter-btn" data-filter="germanic" data-i18n="flt_germanic">Германські</button>
+          </div>
+
+          <div class="filter-controls">
+            <input type="text" id="langSearch" class="search-input" placeholder="Пошук мови / Search..." />
+            <select id="langSort" class="sort-select">
+              <option value="default" data-i18n="sort_default">За популярністю</option>
+              <option value="az" data-i18n="sort_az">За алфавітом (А → Я / A → Z)</option>
+              <option value="za" data-i18n="sort_za">За алфавітом (Я → А / Z → A)</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Languages Grid Rendered via JS -->
+        <div class="languages-grid" id="languagesContainer"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="index.html" class="logo footer-logo">Lingo<span>Loft</span></a>
+        <p class="footer-about" data-i18n="footer_about">Сучасна онлайн-школа іноземних мов. Навчання з комфортом, естетикою та фокусом на результат.</p>
+      </div>
+      <div>
+        <h4 data-i18n="footer_nav">Навігація</h4>
+        <ul class="footer-links">
+          <li><a href="index.html" data-i18n="nav_home">Головна</a></li>
+          <li><a href="courses.html" data-i18n="nav_languages">Мови (18)</a></li>
+          <li><a href="formats.html" data-i18n="nav_formats">Формати та ціни</a></li>
+          <li><a href="contacts.html" data-i18n="nav_contacts">Контакти</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 data-i18n="footer_contact">Зв'язок</h4>
+        <p>lingoloft.ua@lingoloft-school.example</p>
+        <p>+380 (44) 000-11-22 <small data-i18n="demo_short">(демо)</small></p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>© 2026 Турченко Валентина | v.turchenko_femp_17_24_b_d@knute.edu.ua</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal -->
+  <div class="modal-overlay" id="bookingModal">
+    <div class="modal">
+      <button class="modal-close" id="closeModal">×</button>
+      <h3 data-i18n="modal_title">Запис на пробний урок або тест</h3>
+      <p class="modal-sub" data-i18n="modal_sub">Заповніть форму, і менеджер LingoLoft зв'яжеться з вами для підбору програми.</p>
+      <form id="bookingForm" class="form-stack">
+        <input type="text" required placeholder="Ваше ім'я / Your name" />
+        <input type="email" required placeholder="Email" />
+        <select id="modalLangSelect"></select>
+        <select>
+          <option value="individual" data-i18n="fmt_1_title">Індивідуальні заняття</option>
+          <option value="group" data-i18n="fmt_2_title">Групові курси</option>
+          <option value="club" data-i18n="fmt_3_title">Розмовні клуби</option>
+          <option value="exam" data-i18n="fmt_4_title">Підготовка до іспиту</option>
+          <option value="video" data-i18n="fmt_5_title">Відео-уроки за тестом</option>
+        </select>
+        <button type="submit" class="btn btn-primary" data-i18n="modal_submit">Надіслати заявку</button>
+      </form>
+      <div class="form-success" id="formSuccess" hidden data-i18n="modal_success">
+        Дякуємо! Ваша заявка прийнята. Менеджер надішле тест на вказану пошту.
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

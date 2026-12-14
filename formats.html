@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LingoLoft — Формати навчання та ціни</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">Lingo<span>Loft</span></a>
+      <nav class="nav" id="navMenu">
+        <a href="index.html" class="nav-link" data-i18n="nav_home">Головна</a>
+        <a href="courses.html" class="nav-link" data-i18n="nav_languages">Мови (18)</a>
+        <a href="formats.html" class="nav-link active" data-i18n="nav_formats">Формати та ціни</a>
+        <a href="contacts.html" class="nav-link" data-i18n="nav_contacts">Контакти</a>
+      </nav>
+      <div class="header-actions">
+        <button class="lang-switch" id="langSwitch">EN</button>
+        <button class="btn btn-primary btn-sm open-modal-btn" data-i18n="btn_trial">Пробний урок</button>
+        <button class="burger" id="burgerBtn">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="badge" data-i18n="fmt_badge">Послуги та тарифи</span>
+        <h1 data-i18n="fmt_page_title">Формати навчання під твій стиль життя</h1>
+        <p data-i18n="fmt_page_sub">Обирай класичні уроки з викладачем, практику в розмовних клубах або персональну відеопрограму після тестування.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container formats-list">
+        <!-- Format 1 -->
+        <div class="format-card">
+          <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=700&q=80" alt="Individual lessons" />
+          <div class="format-body">
+            <div class="format-top">
+              <span class="tag-accent">1-on-1</span>
+              <span class="price-tag" data-i18n="price_1">від 450 грн / 60 хв</span>
+            </div>
+            <h3 data-i18n="fmt_1_title">Індивідуальні заняття</h3>
+            <p data-i18n="fmt_1_desc">100% уваги викладача, персональна програма та гнучкий розклад. Ідеально для швидкого старту, переїзду або робочих завдань.</p>
+            <button class="btn btn-primary open-modal-btn" data-i18n="btn_choose">Обрати формат</button>
+          </div>
+        </div>
+
+        <!-- Format 2 -->
+        <div class="format-card">
+          <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=700&q=80" alt="Group courses" />
+          <div class="format-body">
+            <div class="format-top">
+              <span class="tag-accent">Mini-groups (4–6)</span>
+              <span class="price-tag" data-i18n="price_2">від 2 600 грн / міс</span>
+            </div>
+            <h3 data-i18n="fmt_2_title">Групові курси</h3>
+            <p data-i18n="fmt_2_desc">Навчання в мінігрупах одного рівня (8 занять на місяць). Динамічні діалоги, командні вправи та підтримка однодумців.</p>
+            <button class="btn btn-primary open-modal-btn" data-i18n="btn_choose">Обрати формат</button>
+          </div>
+        </div>
+
+        <!-- Format 3 -->
+        <div class="format-card">
+          <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=700&q=80" alt="Speaking clubs" />
+          <div class="format-body">
+            <div class="format-top">
+              <span class="tag-accent">Speaking Practice</span>
+              <span class="price-tag" data-i18n="price_3">від 250 грн / зустріч</span>
+            </div>
+            <h3 data-i18n="fmt_3_title">Розмовні клуби</h3>
+            <p data-i18n="fmt_3_desc">Тематичні онлайн-зустрічі щосуботи з модератором або носієм мови. Обговорення фільмів, подорожей, бізнесу та сучасної культури.</p>
+            <button class="btn btn-primary open-modal-btn" data-i18n="btn_choose">Обрати формат</button>
+          </div>
+        </div>
+
+        <!-- Format 4 -->
+        <div class="format-card">
+          <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=700&q=80" alt="Exam prep" />
+          <div class="format-body">
+            <div class="format-top">
+              <span class="tag-accent">IELTS / Goethe / DELF / ECL</span>
+              <span class="price-tag" data-i18n="price_4">від 550 грн / 60 хв</span>
+            </div>
+            <h3 data-i18n="fmt_4_title">Підготовка до іспитів</h3>
+            <p data-i18n="fmt_4_desc">Системна підготовка до міжнародних мовних сертифікатів, вступу до закордонних ВНЗ та складання НМТ з іноземної мови.</p>
+            <button class="btn btn-primary open-modal-btn" data-i18n="btn_choose">Обрати формат</button>
+          </div>
+        </div>
+
+        <!-- Format 5: Video lessons by manager test -->
+        <div class="format-card format-featured">
+          <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=700&q=80" alt="Personalized video lessons" />
+          <div class="format-body">
+            <div class="format-top">
+              <span class="tag-accent" data-i18n="fmt_5_badge">Хіт LingoLoft • Індивідуально</span>
+              <span class="price-tag" data-i18n="price_5">від 1 800 грн / курс</span>
+            </div>
+            <h3 data-i18n="fmt_5_title">Відео-уроки за результатами тесту</h3>
+            <p data-i18n="fmt_5_desc">
+              Наші менеджери надсилають спеціальний діагностичний тест. Після перевірки результатів методист формує індивідуальний пакет відеоуроків, конспектів і тренажерів саме під твої цілі та прогалини в знаннях.
+            </p>
+            <button class="btn btn-primary open-modal-btn" data-i18n="btn_get_test">Пройти тест і отримати курс</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="index.html" class="logo footer-logo">Lingo<span>Loft</span></a>
+        <p class="footer-about" data-i18n="footer_about">Сучасна онлайн-школа іноземних мов. Навчання з комфортом, естетикою та фокусом на результат.</p>
+      </div>
+      <div>
+        <h4 data-i18n="footer_nav">Навігація</h4>
+        <ul class="footer-links">
+          <li><a href="index.html" data-i18n="nav_home">Головна</a></li>
+          <li><a href="courses.html" data-i18n="nav_languages">Мови (18)</a></li>
+          <li><a href="formats.html" data-i18n="nav_formats">Формати та ціни</a></li>
+          <li><a href="contacts.html" data-i18n="nav_contacts">Контакти</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 data-i18n="footer_contact">Зв'язок</h4>
+        <p>lingoloft.ua@lingoloft-school.example</p>
+        <p>+380 (44) 000-11-22 <small data-i18n="demo_short">(демо)</small></p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>© 2026 Турченко Валентина | v.turchenko_femp_17_24_b_d@knute.edu.ua</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal -->
+  <div class="modal-overlay" id="bookingModal">
+    <div class="modal">
+      <button class="modal-close" id="closeModal">×</button>
+      <h3 data-i18n="modal_title">Запис на пробний урок або тест</h3>
+      <p class="modal-sub" data-i18n="modal_sub">Заповніть форму, і менеджер LingoLoft зв'яжеться з вами для підбору програми.</p>
+      <form id="bookingForm" class="form-stack">
+        <input type="text" required placeholder="Ваше ім'я / Your name" />
+        <input type="email" required placeholder="Email" />
+        <select id="modalLangSelect"></select>
+        <select>
+          <option value="individual" data-i18n="fmt_1_title">Індивідуальні заняття</option>
+          <option value="group" data-i18n="fmt_2_title">Групові курси</option>
+          <option value="club" data-i18n="fmt_3_title">Розмовні клуби</option>
+          <option value="exam" data-i18n="fmt_4_title">Підготовка до іспиту</option>
+          <option value="video" data-i18n="fmt_5_title">Відео-уроки за тестом</option>
+        </select>
+        <button type="submit" class="btn btn-primary" data-i18n="modal_submit">Надіслати заявку</button>
+      </form>
+      <div class="form-success" id="formSuccess" hidden data-i18n="modal_success">
+        Дякуємо! Ваша заявка прийнята. Менеджер надішле тест на вказану пошту.
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

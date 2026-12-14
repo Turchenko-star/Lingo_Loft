@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LingoLoft — Онлайн-школа іноземних мов</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">Lingo<span>Loft</span></a>
+      <nav class="nav" id="navMenu">
+        <a href="index.html" class="nav-link active" data-i18n="nav_home">Головна</a>
+        <a href="courses.html" class="nav-link" data-i18n="nav_languages">Мови (18)</a>
+        <a href="formats.html" class="nav-link" data-i18n="nav_formats">Формати та ціни</a>
+        <a href="contacts.html" class="nav-link" data-i18n="nav_contacts">Контакти</a>
+      </nav>
+      <div class="header-actions">
+        <button class="lang-switch" id="langSwitch" aria-label="Switch language">EN</button>
+        <button class="btn btn-primary btn-sm open-modal-btn" data-i18n="btn_trial">Пробний урок</button>
+        <button class="burger" id="burgerBtn" aria-label="Menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="badge" data-i18n="hero_badge">Сучасний простір для вивчення мов</span>
+          <h1 data-i18n="hero_title">Говори вільно з <span>LingoLoft</span> — у твоєму ритмі та стилі</h1>
+          <p data-i18n="hero_subtitle">
+            18 європейських мов, індивідуальна траєкторія навчання, розмовні клуби та персональні відеокурси, підібрані після діагностичного тесту.
+          </p>
+          <div class="hero-buttons">
+            <a href="courses.html" class="btn btn-primary" data-i18n="hero_btn_langs">Обрати мову</a>
+            <a href="formats.html" class="btn btn-outline" data-i18n="hero_btn_formats">Формати навчання</a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat-item">
+              <strong>18</strong>
+              <span data-i18n="stat_langs">мов світу</span>
+            </div>
+            <div class="stat-item">
+              <strong>5</strong>
+              <span data-i18n="stat_formats">форматів навчання</span>
+            </div>
+            <div class="stat-item">
+              <strong>98%</strong>
+              <span data-i18n="stat_students">задоволених студентів</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-image-wrap">
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=80" alt="LingoLoft Online Learning" class="hero-img" />
+          <div class="floating-card">
+            <span class="accent-dot"></span>
+            <div>
+              <strong data-i18n="float_title">Діагностичний тест</strong>
+              <p data-i18n="float_desc">Персональний підбір відеоуроків під твій рівень</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Advantages Section -->
+    <section class="section section-milk">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag" data-i18n="why_tag">Чому обирають нас</span>
+          <h2 data-i18n="why_title">Естетика навчання без стресу</h2>
+        </div>
+        <div class="cards-grid-3">
+          <div class="info-card">
+            <div class="icon-box">01</div>
+            <h3 data-i18n="adv1_title">Гнучкий графік</h3>
+            <p data-i18n="adv1_desc">Навчайся вранці за кавою або ввечері після роботи. Усі матеріали доступні 24/7 у твоєму особистому кабінеті.</p>
+          </div>
+          <div class="info-card">
+            <div class="icon-box">02</div>
+            <h3 data-i18n="adv2_title">Персональний підбір</h3>
+            <p data-i18n="adv2_desc">Пройди вступний тест від наших менеджерів — і ми сформуємо індивідуальний плейлист відеоуроків саме під твої прогалини.</p>
+          </div>
+          <div class="info-card">
+            <div class="icon-box">03</div>
+            <h3 data-i18n="adv3_title">Жива практика</h3>
+            <p data-i18n="adv3_desc">Щотижневі розмовні клуби з носіями мови та викладачами для подолання мовного бар'єру з першого місяця.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Preview Languages -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header-row">
+          <div>
+            <span class="section-tag" data-i18n="pop_tag">Популярні напрямки</span>
+            <h2 data-i18n="pop_title">Обери свою наступну мову</h2>
+          </div>
+          <a href="courses.html" class="btn btn-outline" data-i18n="pop_all">Усі 18 мов →</a>
+        </div>
+        <div class="cards-grid-4">
+          <div class="lang-preview-card">
+            <span class="lang-pill">EN / UK</span>
+            <h3 data-i18n="lang_en_uk">Англійська та Британська</h3>
+            <p data-i18n="lang_en_desc">Від базового рівня до ділової англійської та класичної британської вимови.</p>
+          </div>
+          <div class="lang-preview-card">
+            <span class="lang-pill">DE</span>
+            <h3 data-i18n="lang_de">Німецька</h3>
+            <p data-i18n="lang_de_desc">Структурована граматика, підготовка до Goethe-Zertifikat та вільне спілкування.</p>
+          </div>
+          <div class="lang-preview-card">
+            <span class="lang-pill">FR / ES / IT</span>
+            <h3 data-i18n="lang_rom">Романські мови</h3>
+            <p data-i18n="lang_rom_desc">Французька, іспанська, італійська, португальська та румунська для подорожей і кар'єри.</p>
+          </div>
+          <div class="lang-preview-card">
+            <span class="lang-pill">PL / CZ / SK</span>
+            <h3 data-i18n="lang_slav">Слов'янські та скандинавські</h3>
+            <p data-i18n="lang_slav_desc">Польська, чеська, словацька, словенська, болгарська, шведська, норвезька, данська.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Banner -->
+    <section class="section section-beige">
+      <div class="container cta-box">
+        <div>
+          <h2 data-i18n="cta_title">Не знаєш, з якого рівня почати?</h2>
+          <p data-i18n="cta_desc">Залиш заявку — менеджер надішле діагностичний тест і підбере оптимальний формат або пакет відеоуроків.</p>
+        </div>
+        <button class="btn btn-primary open-modal-btn" data-i18n="cta_btn">Отримати тест</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="index.html" class="logo footer-logo">Lingo<span>Loft</span></a>
+        <p class="footer-about" data-i18n="footer_about">Сучасна онлайн-школа іноземних мов. Навчання з комфортом, естетикою та фокусом на результат.</p>
+      </div>
+      <div>
+        <h4 data-i18n="footer_nav">Навігація</h4>
+        <ul class="footer-links">
+          <li><a href="index.html" data-i18n="nav_home">Головна</a></li>
+          <li><a href="courses.html" data-i18n="nav_languages">Мови (18)</a></li>
+          <li><a href="formats.html" data-i18n="nav_formats">Формати та ціни</a></li>
+          <li><a href="contacts.html" data-i18n="nav_contacts">Контакти</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 data-i18n="footer_contact">Зв'язок</h4>
+        <p>lingoloft.ua@lingoloft-school.example</p>
+        <p>+380 (44) 000-11-22 <small data-i18n="demo_short">(демо)</small></p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>© 2026 Турченко Валентина | v.turchenko_femp_17_24_b_d@knute.edu.ua</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal -->
+  <div class="modal-overlay" id="bookingModal">
+    <div class="modal">
+      <button class="modal-close" id="closeModal">×</button>
+      <h3 data-i18n="modal_title">Запис на пробний урок або тест</h3>
+      <p class="modal-sub" data-i18n="modal_sub">Заповніть форму, і менеджер LingoLoft зв'яжеться з вами для підбору програми.</p>
+      <form id="bookingForm" class="form-stack">
+        <input type="text" required placeholder="Ваше ім'я / Your name" />
+        <input type="email" required placeholder="Email" />
+        <select id="modalLangSelect"></select>
+        <select>
+          <option value="individual" data-i18n="fmt_1_title">Індивідуальні заняття</option>
+          <option value="group" data-i18n="fmt_2_title">Групові курси</option>
+          <option value="club" data-i18n="fmt_3_title">Розмовні клуби</option>
+          <option value="exam" data-i18n="fmt_4_title">Підготовка до іспиту</option>
+          <option value="video" data-i18n="fmt_5_title">Відео-уроки за тестом</option>
+        </select>
+        <button type="submit" class="btn btn-primary" data-i18n="modal_submit">Надіслати заявку</button>
+      </form>
+      <div class="form-success" id="formSuccess" hidden data-i18n="modal_success">
+        Дякуємо! Ваша заявка прийнята. Менеджер надішле тест на вказану пошту.
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
