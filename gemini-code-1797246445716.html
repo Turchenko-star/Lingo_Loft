@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Мови та послуги — LingoLoft</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="courses">
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-dot"></span>LingoLoft
+      </a>
+
+      <button class="burger" id="burgerBtn" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="main-nav" id="mainNav">
+        <a href="index.html" class="nav-link" data-i18n="nav_home">Головна</a>
+        <a href="courses.html" class="nav-link active" data-i18n="nav_courses">Мови та послуги</a>
+        <a href="contacts.html" class="nav-link" data-i18n="nav_contacts">Контакти</a>
+      </nav>
+
+      <div class="lang-switch" role="group" aria-label="Language switch">
+        <button class="lang-btn active" data-lang="uk">UA</button>
+        <button class="lang-btn" data-lang="en">EN</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="badge" data-i18n="courses_badge">Каталог програм 2026</span>
+        <h1 data-i18n="courses_title">Іноземні мови та формати навчання</h1>
+        <p class="hero-lead" data-i18n="courses_subtitle">
+          Обирайте серед 18 мов та комбінуйте живі заняття з персональними відео-уроками.
+        </p>
+      </div>
+    </section>
+
+    <!-- Languages Filter Section -->
+    <section class="section">
+      <div class="container">
+        <div class="filter-toolbar">
+          <div class="filter-buttons" id="filterGroup">
+            <button class="filter-btn active" data-filter="all" data-i18n="filter_all">Усі мови (18)</button>
+            <button class="filter-btn" data-filter="popular" data-i18n="filter_popular">Популярні</button>
+            <button class="filter-btn" data-filter="slavic" data-i18n="filter_slavic">Слов'янські</button>
+            <button class="filter-btn" data-filter="romance" data-i18n="filter_romance">Романські</button>
+            <button class="filter-btn" data-filter="germanic" data-i18n="filter_germanic">Германські та скандинавські</button>
+          </div>
+
+          <div class="filter-controls">
+            <input type="text" id="langSearch" class="search-input" placeholder="Пошук мови..." data-i18n-placeholder="search_placeholder">
+            <select id="langSort" class="sort-select" aria-label="Sort languages">
+              <option value="default" data-i18n="sort_default">За замовчуванням</option>
+              <option value="az" data-i18n="sort_az">За алфавітом (А–Я / A–Z)</option>
+              <option value="za" data-i18n="sort_za">У зворотному порядку (Я–А / Z–A)</option>
+              <option value="popular" data-i18n="sort_popular">Спочатку популярні</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="languages-grid" id="languagesGrid">
+          <!-- Картки мов генеруються динамічно через script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Study Formats & Pricing -->
+    <section class="section section-beige" id="formats">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker" data-i18n="formats_kicker">Тарифи та формати</span>
+          <h2 data-i18n="formats_title">Формати навчання з орієнтовною вартістю</h2>
+          <p data-i18n="formats_note">Ціни вказані орієнтовно для будь-якої з 18 мов. Можлива оплата в гривнях або євро.</p>
+        </div>
+
+        <div class="pricing-grid">
+          <article class="price-card">
+            <div class="price-head">
+              <span class="tag-pill" data-i18n="fmt1_tag">Персональний темп</span>
+              <h3 data-i18n="fmt1_title">Індивідуальні заняття</h3>
+              <div class="price-value">550 грн <span>/ 60 хв (~13 €)</span></div>
+            </div>
+            <p data-i18n="fmt1_desc">Програма будується виключно під ваш запит: робота, переїзд, подорожі чи вільне спілкування.</p>
+            <ul class="check-list">
+              <li data-i18n="fmt1_li1">Гнучкий графік перенесення уроків</li>
+              <li data-i18n="fmt1_li2">Персональний викладач-наставник</li>
+              <li data-i18n="fmt1_li3">Інтерактивна платформа з матеріалами</li>
+            </ul>
+            <a href="contacts.html" class="btn btn-outline full-width" data-i18n="btn_enroll">Записатися</a>
+          </article>
+
+          <article class="price-card featured">
+            <div class="featured-ribbon" data-i18n="fmt_popular_badge">Хіт вибору</div>
+            <div class="price-head">
+              <span class="tag-pill terracotta-pill" data-i18n="fmt2_tag">Підбір за тестом</span>
+              <h3 data-i18n="fmt2_title">Персональні відео-уроки</h3>
+              <div class="price-value">1 450 грн <span>/ пакет 10 уроків (~34 €)</span></div>
+            </div>
+            <p data-i18n="fmt2_desc">Ви проходите діагностичний тест, а наші менеджери аналізують його та індивідуально підбирають відео-уроки саме під ваші прогалини та цілі.</p>
+            <ul class="check-list">
+              <li data-i18n="fmt2_li1">Детальна перевірка тесту менеджером</li>
+              <li data-i18n="fmt2_li2">Персональна добірка відео + конспекти</li>
+              <li data-i18n="fmt2_li3">Доступ до матеріалів 24/7 та перевірка ДЗ</li>
+            </ul>
+            <a href="contacts.html" class="btn btn-primary full-width" data-i18n="btn_get_test">Пройти тест для підбору</a>
+          </article>
+
+          <article class="price-card">
+            <div class="price-head">
+              <span class="tag-pill" data-i18n="fmt3_tag">Міні-групи 4–6 осіб</span>
+              <h3 data-i18n="fmt3_title">Групові курси</h3>
+              <div class="price-value">3 200 грн <span>/ місяць, 8 занять (~75 €)</span></div>
+            </div>
+            <p data-i18n="fmt3_desc">Системне проходження рівня (A1–C1) у команді однодумців з постійною комунікацією в парах.</p>
+            <ul class="check-list">
+              <li data-i18n="fmt3_li1">Фіксований розклад двічі на тиждень</li>
+              <li data-i18n="fmt3_li2">Групи за рівнем та віком</li>
+              <li data-i18n="fmt3_li3">Сертифікат школи після завершення рівня</li>
+            </ul>
+            <a href="contacts.html" class="btn btn-outline full-width" data-i18n="btn_enroll">Записатися</a>
+          </article>
+
+          <article class="price-card">
+            <div class="price-head">
+              <span class="tag-pill olive-pill" data-i18n="fmt4_tag">Практика мовлення</span>
+              <h3 data-i18n="fmt4_title">Розмовні клуби</h3>
+              <div class="price-value">280 грн <span>/ зустріч 90 хв (~6.5 €)</span></div>
+            </div>
+            <p data-i18n="fmt4_desc">Тематичні дискусії, дебати, розбір фільмів та подолання мовного бар'єру з модератором або носієм мови.</p>
+            <ul class="check-list">
+              <li data-i18n="fmt4_li1">Актуальні теми та словничок до зустрічі</li>
+              <li data-i18n="fmt4_li2">Абонемент на 4 зустрічі — 980 грн</li>
+              <li data-i18n="fmt4_li3">Затишна атмосфера без оцінок</li>
+            </ul>
+            <a href="contacts.html" class="btn btn-outline full-width" data-i18n="btn_enroll">Записатися</a>
+          </article>
+
+          <article class="price-card">
+            <div class="price-head">
+              <span class="tag-pill" data-i18n="fmt5_tag">Сертифікація</span>
+              <h3 data-i18n="fmt5_title">Підготовка до іспитів</h3>
+              <div class="price-value">680 грн <span>/ 60 хв (~16 €)</span></div>
+            </div>
+            <p data-i18n="fmt5_desc">Цільова підготовка до міжнародних іспитів (IELTS, Cambridge, TestDaF, DELF/DALF, DELE, державний сертифікат).</p>
+            <ul class="check-list">
+              <li data-i18n="fmt5_li1">Пробні симуляції іспиту на час</li>
+              <li data-i18n="fmt5_li2">Стратегії складання Writing та Speaking</li>
+              <li data-i18n="fmt5_li3">Чіткий дедлайн-план до дати іспиту</li>
+            </ul>
+            <a href="contacts.html" class="btn btn-outline full-width" data-i18n="btn_enroll">Записатися</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="index.html" class="logo footer-logo"><span class="logo-dot"></span>LingoLoft</a>
+        <p class="footer-desc" data-i18n="footer_about">Сучасна онлайн-школа європейських мов. Навчайтесь з будь-якої точки світу.</p>
+      </div>
+      <div class="footer-nav">
+        <h4 data-i18n="footer_nav_title">Навігація</h4>
+        <a href="index.html" data-i18n="nav_home">Головна</a>
+        <a href="courses.html" data-i18n="nav_courses">Мови та послуги</a>
+        <a href="contacts.html" data-i18n="nav_contacts">Контакти</a>
+      </div>
+      <div class="footer-author">
+        <h4 data-i18n="footer_dev_title">Розробка сайту</h4>
+        <p>© 2026 Турченко Валентина. Усі права захищено.</p>
+        <p><a href="mailto:v.turchenko_femp_17_24_b_d@knute.edu.ua">v.turchenko_femp_17_24_b_d@knute.edu.ua</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
